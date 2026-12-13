@@ -1,0 +1,142 @@
+.about {
+  background: var(--paper-light);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.94fr 1.06fr;
+  align-items: center;
+  gap: clamp(48px, 10vw, 140px);
+}
+
+.about-art {
+  position: relative;
+  display: flex;
+  min-height: 500px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #d7d1f1;
+  isolation: isolate;
+}
+
+.about-art::before {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background: linear-gradient(145deg, #d7d1f1, #b4b1eb 66%, #9888de);
+  content: '';
+}
+
+.about-art-top,
+.about-art-bottom {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  color: #37317a;
+  font-family: var(--font-mono);
+  font-size: 0.61rem;
+  line-height: 1.45;
+  letter-spacing: 0.03em;
+}
+
+.about-monogram {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  color: var(--paper-light);
+  font-family: var(--font-display);
+  font-size: clamp(9rem, 19vw, 15rem);
+  font-weight: 600;
+  line-height: 0.8;
+  letter-spacing: -0.13em;
+  text-shadow: 0 15px 40px rgba(37, 32, 99, 0.14);
+}
+
+.about-monogram span {
+  color: var(--blue);
+}
+
+.about-art-bottom {
+  align-items: flex-end;
+}
+
+.about-art-bottom i {
+  color: var(--blue);
+  font-size: 2rem;
+  font-style: normal;
+}
+
+.about-sun {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: 65%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  box-shadow: 0 0 0 36px rgba(255, 255, 255, 0.11), 0 0 0 72px rgba(255, 255, 255, 0.08);
+  transform: translate(-50%, -50%);
+}
+
+.about-copy {
+  padding: 12px 0;
+}
+
+.about-copy .section-title {
+  margin-bottom: 27px;
+}
+
+.about-copy > p {
+  max-width: 500px;
+  margin: 0 0 17px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 16px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--ink);
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.about-link span {
+  color: var(--blue);
+  transition: transform 180ms ease;
+}
+
+.about-link:hover span {
+  transform: translate(3px, 3px);
+}
+
+@media (max-width: 760px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .about-art {
+    min-height: 420px;
+  }
+
+  .about-monogram {
+    font-size: clamp(10rem, 34vw, 14rem);
+  }
+}
+
+@media (max-width: 460px) {
+  .about-art {
+    min-height: 340px;
+    padding: 20px;
+  }
+}

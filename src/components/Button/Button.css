@@ -1,0 +1,27 @@
+.button-primary {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+}
+
+.button-primary:hover {
+  border-color: var(--violet);
+  background: var(--violet);
+}
+
+.button-outline {
+  background: transparent;
+  color: var(--ink);
+}
+
+.button-outline:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper-light);
+}
+
+.button-dark {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
